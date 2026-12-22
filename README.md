@@ -2,7 +2,7 @@
 
 ![Student Result Analyzer - admin dashboard, bulk delete and student marksheet](project-preview.png)
 
-*Screenshots use made-up demo data.*
+
 
 <div align="center">
 
