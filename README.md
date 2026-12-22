@@ -1,6 +1,6 @@
 # Student Result Analyzer & Marksheet Generator
 
-![Student Result Analyzer - admin dashboard, bulk delete and student marksheet](docs/project-preview.png)
+![Student Result Analyzer - admin dashboard, bulk delete and student marksheet](project-preview.png)
 
 *Screenshots use made-up demo data.*
 
