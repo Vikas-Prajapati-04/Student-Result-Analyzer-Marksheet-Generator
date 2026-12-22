@@ -8,7 +8,7 @@
 
 # Employee Management System
 
-<img src="images/project.png" alt="Project Screenshot" width="800">
+<img src="images.png" alt="StudentResultAnalyzer" width="800">
 
 </div>
 
