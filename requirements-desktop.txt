@@ -1,0 +1,5 @@
+# Only needed for the Student Desktop App (.exe) - install with:
+#   pip install -r requirements.txt -r requirements-desktop.txt
+pywebview>=4.4       # native window used by student_app.py
+pythonnet>=3.0.5     # .NET bridge pywebview uses on Windows (student_app.py loads it explicitly)
+pyinstaller>=6.0     # only needed to BUILD the .exe

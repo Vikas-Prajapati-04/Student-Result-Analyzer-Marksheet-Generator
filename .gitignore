@@ -1,0 +1,28 @@
+# ── Python ──
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# ── Runtime data — NEVER commit (real student data, config, credentials) ──
+data/
+*.db
+*.sqlite
+*.sqlite3
+ADMIN_URL.txt
+config.txt
+.env
+
+# ── Build output ──
+build/
+dist/
+*.exe
+*.spec
+
+# ── Editor / OS noise ──
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log

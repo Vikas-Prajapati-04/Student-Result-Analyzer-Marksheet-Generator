@@ -1,0 +1,4 @@
+# Core (Admin Server + Student Server) — install with:  pip install -r requirements.txt
+Flask>=2.3
+Werkzeug>=2.3
+openpyxl>=3.1        # optional: lets the admin bulk-upload Excel (.xlsx) files
