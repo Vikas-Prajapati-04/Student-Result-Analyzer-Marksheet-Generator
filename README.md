@@ -4,6 +4,14 @@
 
 *Screenshots use made-up demo data.*
 
+<div align="center">
+
+# Employee Management System
+
+<img src="images/project.png" alt="Project Screenshot" width="800">
+
+</div>
+
 A two-part result-management system:
 
 | Part | File | What it is |
