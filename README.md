@@ -6,7 +6,6 @@
 
 <div align="center">
 
-# Employee Management System
 
 <img src="images.png" alt="StudentResultAnalyzer" width="800">
 
